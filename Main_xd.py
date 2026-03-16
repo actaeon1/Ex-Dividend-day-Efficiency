@@ -6,7 +6,7 @@ from datetime import datetime, timedelta
 
 'Jsonl File path'
 # อ่านข้อมูลไฟล์ Jsonl
-with open(r'D:\eff_market\dividends_formatted.jsonl', encoding='utf-8') as f:
+with open(r'Jsonl File path', encoding='utf-8') as f:
     content = f.read()
 content = re.sub(r',\s*\n', '\n', content)
 
